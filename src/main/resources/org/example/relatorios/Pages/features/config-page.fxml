@@ -1,0 +1,31 @@
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.text.Font?>
+<BorderPane
+        stylesheets="@../../styles/app.css" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.relatorios.controllers.ConfigController">
+    <center>
+        <VBox styleClass="card">
+            <Label text="Adicionar usuários:">
+                <font>
+                    <Font size="30"/>
+                </font>
+            </Label>
+
+            <Label>Nome de usuário</Label>
+            <TextField styleClass="config" fx:id="userName"></TextField>
+
+            <Label text="Senha:">
+                <font>
+                    <Font size="20"/>
+                </font>
+            </Label>
+            <TextField styleClass="config" fx:id="userPassword"></TextField>
+
+            <Button text="adicionar" onAction="#adicionarUser"/>
+        </VBox>
+    </center>
+</BorderPane>

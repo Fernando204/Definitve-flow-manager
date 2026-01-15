@@ -1,0 +1,46 @@
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Button?>
+<BorderPane
+        stylesheets="@../../styles/categoryPage.css"
+>
+
+    <center>
+        <StackPane>
+            <HBox spacing="30" style="-fx-padding: 20px">
+                <VBox spacing="20">
+                    <Label styleClass="titleLabel" text="Adicionar categoria:"/>
+                    <VBox styleClass="card" spacing="20">
+                        <Label styleClass="descriptLabel" text="Nome da categoria: "/>
+                        <TextField/>
+
+                        <Label styleClass="descriptLabel" text="Tipo de categoria: "/>
+                        <ChoiceBox/>
+
+                        <Button text="confirmar"/>
+                    </VBox>
+                </VBox>
+
+                <VBox spacing="20">
+                    <Label styleClass="titleLabel" text="Lista de Categorias: "/>
+                    <VBox styleClass="card">
+                        <ScrollPane fitToWidth="true">
+                            <content>
+                                <VBox>
+
+                                </VBox>
+                            </content>
+                        </ScrollPane>
+                    </VBox>
+                </VBox>
+
+            </HBox>
+        </StackPane>
+    </center>
+</BorderPane>

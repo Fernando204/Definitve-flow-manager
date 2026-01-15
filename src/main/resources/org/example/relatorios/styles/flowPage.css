@@ -1,0 +1,22 @@
+.choiceBox{
+    -fx-pref-width: 100px;
+    -fx-min-width: 100px;
+    -fx-max-width: 100px;
+    -fx-text-fill: black;
+}
+.vbox{
+    -fx-max-width: 500px;
+}
+.textField{
+    -fx-min-width: 200px;
+    -fx-max-width: 200px;
+}
+.container{
+    -fx-padding: 20px 30px 30px 30px;
+}
+.scroll{
+    -fx-max-width: 300px
+}
+.descriptLabel{
+    -fx-font-size: 21px;
+}

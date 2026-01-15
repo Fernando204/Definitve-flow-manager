@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.geometry.Insets?>
+<BorderPane  xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.relatorios.controllers.LoginController">
+   <center>
+      <StackPane  >
+        <VBox styleClass="card" alignment="CENTER" maxWidth="400" spacing="20" maxHeight="600">
+           <Label text="Login" textAlignment="CENTER" textFill="WHITE">
+              <font>
+                 <Font size="46.0" />
+              </font>
+           </Label>
+
+           <VBox>
+              <Label text="Nome de Usuário" textAlignment="CENTER" textFill="WHITE">
+                 <font>
+                    <Font size="16.0" />
+                 </font>
+              </Label>
+              <TextField fx:id="userName" layoutX="76.0" layoutY="200.0" prefHeight="62.0" prefWidth="249.0" />
+           </VBox>
+
+            <VBox>
+               <Label text="Senha" textAlignment="CENTER" textFill="WHITE">
+                  <font>
+                     <Font size="16.0" />
+                  </font>
+               </Label>
+               <PasswordField fx:id="userPassword" layoutX="76.0" layoutY="330.0" prefHeight="62.0" prefWidth="249.0" />
+            </VBox>
+
+           <Button mnemonicParsing="false" onAction="#login" prefHeight="63.0" prefWidth="181.0" style="-fx-background-color: #3FA9F5;" text="Entrar" textFill="#0f172a">
+              <font>
+                 <Font size="29.0" />
+              </font>
+           </Button>
+
+        </VBox>
+         <Label fx:id="messageLabel" styleClass="message-label">
+
+         </Label>
+      </StackPane>
+   </center>
+
+   <left>
+      <StackPane>
+         <Button StackPane.alignment="TOP_LEFT" text="Fechar" onAction="#closePage">
+            <StackPane.margin>
+               <Insets top="20" left="20"></Insets>
+            </StackPane.margin>
+         </Button>
+      </StackPane>
+   </left>
+
+</BorderPane>

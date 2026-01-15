@@ -1,0 +1,7 @@
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.control.Label?>
+<BorderPane>
+    <center>
+        <Label text="Hello world"></Label>
+    </center>
+</BorderPane>

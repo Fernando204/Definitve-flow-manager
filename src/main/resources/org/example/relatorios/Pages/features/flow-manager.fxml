@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.relatorios.controllers.FlowManager"
+            style="-fx-background-color: #2A3339;"
+            stylesheets="@../../styles/flowPage.css">
+
+   <!-- CONTEÚDO CENTRAL -->
+   <center>
+      <StackPane  style="-fx-background: #2A3339;">
+         <children>
+
+            <HBox spacing="30"  styleClass="container">
+               <VBox styleClass="vbox" spacing="15" HBox.hgrow="ALWAYS">
+                  <Label text="Adicionar entradas" textFill="#e8e8e8">
+                     <font><Font size="27"/></font>
+                  </Label>
+
+                  <VBox spacing="12" style="-fx-background-color:#3A464D; -fx-padding:20;">
+                     <Label styleClass="descriptLabel" text="Descrição:" textFill="#ebebeb"/>
+                     <TextField styleClass="textField" fx:id="entryDescription"/>
+
+                     <Label styleClass="descriptLabel" text="Categoria:" textFill="WHITE"/>
+                     <ChoiceBox styleClass="choiceBox" fx:id="entryCategory"/>
+
+                     <Label styleClass="descriptLabel" text="Forma de Pagamento:" textFill="WHITE"/>
+                     <ChoiceBox styleClass="choiceBox" fx:id="entryPayment"/>
+
+                     <Label styleClass="descriptLabel" text="Status:" textFill="WHITE"/>
+                     <ChoiceBox styleClass="choiceBox" fx:id="entryStatus"/>
+
+                     <Label styleClass="descriptLabel" text="Valor:" textFill="#ebebeb"/>
+                     <TextField styleClass="textField" fx:id="entryValue" promptText="00,00 R$"/>
+
+                     <Label styleClass="descriptLabel" text="Data:" textFill="#ebebeb"/>
+                     <DatePicker styleClass="textField" fx:id="entryData"/>
+
+                     <Button text="Confirmar"
+                             onAction="#confirmEntry"
+                             style="-fx-background-color:#3FA9F5;"
+                             prefHeight="50"/>
+                  </VBox>
+               </VBox>
+
+               <!-- ===== SAÍDAS ===== -->
+               <VBox styleClass="vbox" spacing="15" HBox.hgrow="ALWAYS">
+                  <Label text="Adicionar saídas" textFill="#e8e8e8">
+                     <font><Font size="27"/></font>
+                  </Label>
+
+                  <VBox spacing="12" style="-fx-background-color:#3A464D; -fx-padding:20;">
+                     <Label styleClass="descriptLabel" text="Descrição:" textFill="#ebebeb"/>
+                     <TextField styleClass="textField" fx:id="outDescription"/>
+
+                     <Label text="Categoria:" styleClass="descriptLabel" textFill="WHITE"/>
+                     <ChoiceBox styleClass="choiceBox" fx:id="outCategory"/>
+
+                     <Label text="Forma de Pagamento:" textFill="WHITE" styleClass="descriptLabel"/>
+                     <ChoiceBox styleClass="choiceBox" fx:id="outPayment"/>
+
+                     <Label text="Status:" textFill="WHITE" styleClass="descriptLabel"/>
+                     <ChoiceBox styleClass="choiceBox" fx:id="outStatus"/>
+
+                     <Label text="Valor:" textFill="#ebebeb" styleClass="descriptLabel"/>
+                     <TextField styleClass="textField" fx:id="outValue" promptText="00,00 R$"/>
+
+                     <Label text="Data:" textFill="#ebebeb" styleClass="descriptLabel"/>
+                     <TextField styleClass="textField" fx:id="outDate" promptText="dd/mm/yyyy"/>
+
+                     <Button text="Confirmar"
+                             onAction="#confirmOut"
+                             style="-fx-background-color:#3FA9F5;"
+                             prefHeight="50"/>
+                  </VBox>
+               </VBox>
+
+               <!-- ===== CATEGORIAS ===== -->
+<!--               <VBox styleClass="vbox" spacing="15" prefWidth="400">-->
+<!--                  <Label text="Adicionar Categoria:" textFill="WHITE">-->
+<!--                     <font><Font size="28"/></font>-->
+<!--                  </Label>-->
+
+<!--                  <VBox spacing="10" style="-fx-background-color:#3A464D; -fx-padding:20; -fx-max-width: 500px">-->
+<!--                     <HBox spacing="10">-->
+<!--                        <ChoiceBox  maxWidth="300"/>-->
+<!--                        <TextField styleClass="textField" HBox.hgrow="ALWAYS"/>-->
+<!--                        <Button text="Adicionar"/>-->
+<!--                     </HBox>-->
+
+<!--                     <ScrollPane styleClass="scroll">-->
+<!--                        <content>-->
+<!--                           <VBox spacing="8"/>-->
+<!--                        </content>-->
+<!--                     </ScrollPane>-->
+<!--                  </VBox>-->
+<!--               </VBox>-->
+
+            </HBox>
+
+         </children>
+      </StackPane>
+   </center>
+
+   <bottom>
+      <Label fx:id="messageLabel"
+             textFill="RED"
+             BorderPane.alignment="CENTER"
+             style="-fx-padding:20;">
+         <font><Font size="40"/></font>
+      </Label>
+   </bottom>
+
+</BorderPane>

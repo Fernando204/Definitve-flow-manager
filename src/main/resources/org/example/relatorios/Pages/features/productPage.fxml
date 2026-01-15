@@ -1,0 +1,64 @@
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.Region?>
+<BorderPane
+        xmlns="http://javafx.com/javafx/8"
+        xmlns:fx="http://javafx.com/fxml/1"
+        stylesheets="@../../styles/productPage.css">
+   <center>
+      <StackPane>
+         <HBox spacing="20" style="-fx-padding: 30px">
+            <VBox style="-fx-max-width: 400px" >
+               <Label styleClass="titleLabel" text="Adicionar Produto: "/>
+
+               <VBox styleClass="card" spacing="15">
+                  <Label styleClass="descriptLabel" text="Nome do produto: "/>
+                  <TextField/>
+
+                  <Label  styleClass="descriptLabel" text="Categoria: "/>
+                  <ChoiceBox styleClass="choiceBox"/>
+
+                  <Label styleClass="descriptLabel" text="preço do produto: "/>
+                  <TextField/>
+
+                  <Label styleClass="descriptLabel" text="Descrição: "/>
+                  <TextField/>
+
+                  <Button text="Confirmar"/>
+
+               </VBox>
+            </VBox>
+
+            <VBox>
+               <Label text="Produtos cadastrados:" styleClass="titleLabel"/>
+
+               <VBox styleClass="card">
+                  <ScrollPane styleClass="scroll-pane" fitToWidth="true">
+                     <content>
+                        <VBox fx:id="productsContainer">
+
+                           <HBox styleClass="productItem" spacing="5">
+                              <Label text="nome do produto"></Label>
+                              <Region HBox.hgrow="ALWAYS"/>
+                              <Label text="Preço do produto"></Label>
+                              <Region HBox.hgrow="ALWAYS"/>
+                              <Button text="+"/>
+                           </HBox>
+
+                        </VBox>
+                     </content>
+                  </ScrollPane>
+               </VBox>
+            </VBox>
+         </HBox>
+
+      </StackPane>
+   </center>
+</BorderPane>

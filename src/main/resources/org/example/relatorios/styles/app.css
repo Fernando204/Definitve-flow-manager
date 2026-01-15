@@ -1,0 +1,63 @@
+.root{
+    -fx-background-color: #2A3339;
+}
+.button{
+    -fx-background-color: #3FA9F5;
+    -fx-font-size: 15px;
+    -fx-text-fill: white;
+}
+.card{
+    -fx-background-color: #3A464D;
+    -fx-padding: 40px;
+}
+.top-bar{
+    -fx-padding: 20px;
+    -fx-background-color: #1F262B;
+}
+.message-label{
+    -fx-text-fill: #ff0000;
+}
+.label{
+    -fx-text-fill: #ebebeb;
+}
+.button:hover{
+    -fx-opacity: 0.6;
+}
+.text-field.config{
+    -fx-max-width: 200px;
+}
+
+.navButton{
+    -fx-background-color: #3A464D;
+    -fx-text-fill: #919191;
+}
+.activeButton{
+      -fx-border-width: 0 0 3 0;   /* top right bottom left */
+      -fx-border-color: transparent transparent #59d8ff transparent;
+      -fx-background-color: rgba(0,162,255,0.15);
+}
+
+.choice-box {
+    -fx-background-color: #2e3b42;
+    -fx-border-color: #4fc3f7;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-mark-color: white;
+}
+
+.choice-box .label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.choice-box .context-menu {
+    -fx-background-color: #2e3b42;
+}
+
+.choice-box .menu-item:focused {
+    -fx-background-color: #4fc3f7;
+}
+
+.choice-box .menu-item .label {
+    -fx-text-fill: white;
+}

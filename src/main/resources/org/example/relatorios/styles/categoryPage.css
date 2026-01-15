@@ -1,0 +1,11 @@
+.card{
+    -fx-background-color: #3A464D;
+    -fx-padding: 40px;
+    -fx-min-width: 400px;
+}
+.titleLabel{
+    -fx-font-size: 22px;
+}
+.descriptLabel{
+    -fx-font-size: 15px;
+}

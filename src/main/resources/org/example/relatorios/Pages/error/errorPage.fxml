@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.control.Label?>
+
+<Pane prefHeight="1080.0" prefWidth="1920.0" style="-fx-background-color: #2A3339;" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.relatorios.controllers.ErrorPageController">
+   <children>
+       <Label layoutX="736.0" layoutY="554.0" prefHeight="103.0" prefWidth="448.0" text="erro ao se conectar no banco de dados!" textFill="WHITE">
+         <font>
+            <Font size="25.0" />
+         </font></Label>
+      <ImageView fx:id="alertImage" fitHeight="150.0" fitWidth="150.0" layoutX="885.0" layoutY="344.0" pickOnBounds="true" preserveRatio="true" />
+      <Button onAction="#closePage" layoutX="856.0" layoutY="749.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="209.0" style="-fx-background-color: #3FA9F5;" text="Fechar" textFill="#0f172a">
+         <font>
+            <Font size="29.0" />
+         </font>
+      </Button>
+      <Button layoutX="856.0" layoutY="657.0" mnemonicParsing="false" prefHeight="76.0" prefWidth="209.0" style="-fx-background-color: #3FA9F5;" text="Tentar conexão" textAlignment="JUSTIFY" textFill="#0f172a">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Button>
+   </children>
+</Pane>
+
+

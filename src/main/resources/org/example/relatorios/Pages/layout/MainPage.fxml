@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.relatorios.controllers.MainController"
+            stylesheets="@../../styles/app.css"
+            >
+
+   <top>
+      <HBox spacing="15"
+            alignment="CENTER_LEFT"
+            styleClass="top-bar">
+
+         <Button text="X"
+                 style="-fx-background-color: red"
+                 textFill="aliceblue"
+                 onAction="#closePage"
+                 />
+
+         <Region HBox.hgrow="ALWAYS"/>
+
+         <Button text="Vendas"
+                 styleClass="activeButton"
+                 onAction="#openSalesPage"
+                 fx:id="salesBt"/>
+
+         <Button text="Clientes"
+                 fx:id="clientsBt"
+                 styleClass="navButton"
+                  onAction="#openClientPage"/>
+
+         <Button text="Fluxo de Caixa"
+                 fx:id="flowBt"
+                 onAction="#openFlowManager"
+                 styleClass="navButton"/>
+
+         <Button text="Produtos"
+                 fx:id="productBt"
+                 onAction="#openProductPage"
+                 styleClass="navButton"/>
+
+         <Button text="Categorias"
+                 fx:id="categoryBt"
+                 styleClass="navButton"
+                 onAction="#openCategoryPage"
+                 />
+
+         <Button text="Relatórios"
+                 fx:id="relatoryBt"
+                 onAction="#openRelatoriosPage"
+                 styleClass="navButton"/>
+
+
+         <Region HBox.hgrow="ALWAYS"/>
+
+         <Button text="Configurações"
+                 styleClass="primary"
+                  onAction="#openConfigs"/>
+      </HBox>
+   </top>
+
+   <center>
+      <StackPane fx:id="contentPane">
+         <fx:include source="../features/salesPage.fxml"/>
+      </StackPane>
+   </center>
+
+</BorderPane>
