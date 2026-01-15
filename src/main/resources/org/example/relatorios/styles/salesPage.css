@@ -1,0 +1,15 @@
+.card{
+     -fx-background-color: #3A464D;
+     -fx-padding: 40px;
+     -fx-min-width: 400px;
+     -fx-max-height: 500px;
+}
+.title{
+    -fx-font-size: 22px;
+}
+.defaultLabel{
+    -fx-font-size: 16px;
+}
+.choiceBox{
+    -fx-min-width: 150px;
+}

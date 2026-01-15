@@ -8,6 +8,9 @@
 <?import javafx.scene.control.ChoiceBox?>
 <?import javafx.scene.control.Button?>
 <BorderPane
+        xmlns="http://javafx.com/javafx/8"
+        xmlns:fx="http://javafx.com/fxml/1"
+        fx:controller="org.example.relatorios.controllers.categoryController"
         stylesheets="@../../styles/categoryPage.css"
 >
 
@@ -18,12 +21,12 @@
                     <Label styleClass="titleLabel" text="Adicionar categoria:"/>
                     <VBox styleClass="card" spacing="20">
                         <Label styleClass="descriptLabel" text="Nome da categoria: "/>
-                        <TextField/>
+                        <TextField fx:id="categoryName"/>
 
                         <Label styleClass="descriptLabel" text="Tipo de categoria: "/>
-                        <ChoiceBox/>
+                        <ChoiceBox fx:id="categoryType"/>
 
-                        <Button text="confirmar"/>
+                        <Button text="confirmar" onAction="#saveCategory"/>
                     </VBox>
                 </VBox>
 

@@ -1,7 +1,65 @@
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.control.Label?>
-<BorderPane>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.control.Spinner?>
+<BorderPane
+        xmlns="http://javafx.com/javafx/8"
+        xmlns:fx="http://javafx.com/fxml/1"
+        fx:controller="org.example.relatorios.controllers.SalesController"
+        stylesheets="@../../styles/salesPage.css"
+>
     <center>
-        <Label text="Hello world"></Label>
+        <HBox style="-fx-padding: 30px;">
+            <VBox styleClass="card" spacing="10">
+                <Label styleClass="title" text="Nova venda"/>
+
+                <GridPane hgap="10" vgap="10">
+
+                    <columnConstraints>
+                        <ColumnConstraints minWidth="30"/>
+                        <ColumnConstraints minWidth="30"/>
+                        <ColumnConstraints minWidth="30"/>
+                        <ColumnConstraints minWidth="30"/>
+                    </columnConstraints>
+
+                    <Label text="Produto:"  styleClass="defaultLabel" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                    <ChoiceBox styleClass="choiceBox" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+
+                    <Label text="Quantidade:" styleClass="defaultLabel" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                    <Spinner GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+                    <Button text="Adicionar"
+                            GridPane.columnIndex="3"
+                            GridPane.rowIndex="1"
+                            GridPane.halignment="RIGHT"/>
+                </GridPane>
+
+                <Label text="itens adicionados: " styleClass="defaultLabel"/>
+                <ScrollPane fitToWidth="true">
+                    <content>
+                        <VBox fx:id="itemsConatiner"></VBox>
+                    </content>
+                </ScrollPane>
+
+                <Label text="cliente (Opcional):" styleClass="defaultLabel"/>
+                <ChoiceBox styleClass="choiceBox"/>
+                <HBox spacing="5">
+                    <Label text="itens: " styleClass="defaultLabel"/><Label fx:id="itensQuantity" text="0"/>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <Label text="Total: " styleClass="defaultLabel"/> <Label fx:id="totalValue" text="0"/>
+                </HBox>
+
+                <Button text="Confirmar venda"/>
+            </VBox>
+        </HBox>
+
     </center>
 </BorderPane>

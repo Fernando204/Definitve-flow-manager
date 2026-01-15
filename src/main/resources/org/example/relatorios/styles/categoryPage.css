@@ -2,6 +2,7 @@
     -fx-background-color: #3A464D;
     -fx-padding: 40px;
     -fx-min-width: 400px;
+    -fx-min-height: 500px;
 }
 .titleLabel{
     -fx-font-size: 22px;

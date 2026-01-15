@@ -92,8 +92,6 @@ public class FlowManager {
                 .append("status",status)
                 .append("valor",valor)
                 .append("data",data);
-
-
     }
 
     @FXML
